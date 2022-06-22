@@ -18,7 +18,14 @@ To make this easier we've made an Postman collection with all the authorization 
 1. Click on the 'ACI-Rental' collection
 
 2. Click on authorization
-3. At the bottom click on 'Get new Access token'
+
+3. At the bottom click on `Get new Access token`
+4. In the prompt click on `surfconext`
+5. Search for `SurfConext Test Idp`
+6. Login wih credentials `staff1` `staff1`
+7. Click 'Use Token' in the popup
+
+Now you can make authenticated requests.
 
 
 
