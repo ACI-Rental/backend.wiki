@@ -9,9 +9,11 @@ To make this easier we've made an Postman collection with all the authorization 
 2. Download the ACI-Rental [Postman Collection](https://www.getpostman.com/collections/8d41e9e413779a32914b). 
 
 ### Generating new access token
-:exclamation: **Make sure you've imported the [collection](https://www.getpostman.com/collections/8d41e9e413779a32914b)!**
+:exclamation: **Make sure you've imported the [collection](https://www.getpostman.com/collections/8d41e9e413779a32914b)**
 
 ⚠️ You need to make sure you've setup keycloak properly. Follow the steps [here](https://github.com/ACI-Rental/backend/tree/feature/getstarted#setup-keycloak) to do so
+
+:memo: We are assuming you are running the docker-compose file as explained [here](https://github.com/ACI-Rental/backend/tree/feature/getstarted#run-the-required-dependencies)
 
 1. Click on the 'ACI-Rental' collection
 
