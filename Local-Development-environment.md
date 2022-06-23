@@ -23,7 +23,7 @@ The collection contains a few default requests, but not for every endpoint.
 
 3. At the bottom click on `Get new Access token`
 4. In the prompt click on `surfconext`
-5. Search for `SurfConext Test Idp`
+5. Navigae to `SurfConext Test Idp` and click on it
 6. Login wih credentials `staff1` `staff1`
 7. Click 'Use Token' in the popup
 
