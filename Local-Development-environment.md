@@ -1,5 +1,5 @@
 # Setup local development environment
-Follow the [Get started](https://github.com/ACI-Rental/backend/blob/feature/getstarted/README.md#get-started) tutorial to setup your local development environment.
+Follow the [Get started](https://github.com/ACI-Rental/backend/blob/S6_S2022_dev/README.md#get-started) tutorial to setup your local development environment.
 # Postman configuration settings
 In each microservice there is authentication. This makes testing the endpoints often difficult as you need to be authenticated. To make it easier to develop we will guide you in setting up your postman configuration.
 
@@ -13,9 +13,9 @@ The collection contains a few default requests, but not for every endpoint.
 ### Generating new access token
 :exclamation: **Make sure you've imported the [collection](https://www.getpostman.com/collections/8d41e9e413779a32914b)**
 
-⚠️ You need to make sure you've setup keycloak properly. Follow the steps [here](https://github.com/ACI-Rental/backend/tree/feature/getstarted#setup-keycloak) to do so
+⚠️ You need to make sure you've setup keycloak properly. Follow the steps [here](https://github.com/ACI-Rental/backend/tree/S6_S2022_dev#setup-keycloak) to do so
 
-:memo: We are assuming you are running the docker-compose file as explained [here](https://github.com/ACI-Rental/backend/tree/feature/getstarted#run-the-required-dependencies)
+:memo: We are assuming you are running the docker-compose file as explained [here](https://github.com/ACI-Rental/backend/tree/S6_S2022_dev#run-the-required-dependencies)
 
 1. Click on the 'ACI-Rental' collection
 
